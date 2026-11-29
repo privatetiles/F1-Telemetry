@@ -110,7 +110,7 @@ export const CIRCUITS: CircuitConfig[] = [
   { id: 'mexican_city',       name: 'Mexico City GP',          flag: '🇲🇽', raceDate: '2026-11-01', hasData: true,  sessions: stdSessionsHIR },
   { id: 'sao_paulo',          name: 'São Paulo GP',            flag: '🇧🇷', raceDate: '2026-11-08', hasData: true,  sessions: stdSessionsCAM },
   { id: 'las_vegas',          name: 'Las Vegas GP',            flag: '🇺🇸', raceDate: '2026-11-21', hasData: true,  sessions: stdSessionsCAM },
-  { id: 'qatar',              name: 'Qatar GP',                flag: '🇶🇦', raceDate: '2026-11-29', hasData: false, sessions: stdSessions    },
+  { id: 'qatar',              name: 'Qatar GP',                flag: '🇶🇦', raceDate: '2026-11-29', hasData: true,  sessions: stdSessionsCAM },
   { id: 'abu_dhabi',          name: 'Abu Dhabi GP',            flag: '🇦🇪', raceDate: '2026-12-06', hasData: false, sessions: stdSessions    },
   // ── 2027 season (provisional dates) ─────────────────────────────────────
   { id: 'australia',          name: 'Australian GP',           flag: '🇦🇺', year: 2027, raceDate: '2027-03-07', hasData: false, sessions: stdSessions },
