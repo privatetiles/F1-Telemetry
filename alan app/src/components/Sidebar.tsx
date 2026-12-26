@@ -1,6 +1,7 @@
+import { useEffect, useRef } from 'react'
 import Icon, { type IconName } from './Icon'
 
-type AppView = 'telemetry' | 'standings' | 'calendar' | 'results' | 'drivers' | 'teams' | 'circuits' | 'pace' | 'pace2' | 'championship' | 'insights' | 'games' | 'historicalraces' | 'socials' | 'changelog' | 'contracts'
+type AppView = 'telemetry' | 'standings' | 'calendar' | 'results' | 'drivers' | 'teams' | 'circuits' | 'pace' | 'pace2' | 'championship' | 'insights' | 'blogs' | 'games' | 'historicalraces' | 'socials' | 'changelog' | 'contracts'
 
 interface Props {
   active: AppView
@@ -18,6 +19,7 @@ const NAV: Array<{ heading: string; items: Array<{ id: AppView; icon: IconName; 
     { id: 'drivers', icon: 'drivers', label: 'Drivers', title: 'Drivers' },
     { id: 'teams', icon: 'teams', label: 'Teams', title: 'Teams' },
     { id: 'circuits', icon: 'circuits', label: 'Circuits', title: 'Circuits' },
+    { id: 'blogs', icon: 'book', label: 'Blogs', title: 'Blogs' },
     { id: 'insights', icon: 'insights', label: 'Insights', title: 'Race insights' },
     { id: 'games', icon: 'games', label: 'Games', title: 'F1 games' },
     { id: 'contracts', icon: 'contract', label: 'Driver Market', title: '2026 driver contracts & silly season' },
@@ -35,6 +37,19 @@ const NAV: Array<{ heading: string; items: Array<{ id: AppView; icon: IconName; 
 ]
 
 export default function Sidebar({ active, onNav }: Props) {
+  const currentTab = useRef<HTMLButtonElement>(null)
+
+  // Deep links can land on an off-screen tab in the horizontal mobile bar.
+  useEffect(() => {
+    const bar = window.matchMedia('(max-width: 768px)')
+    const revealTab = () => {
+      if (bar.matches) currentTab.current?.scrollIntoView({ block: 'nearest', inline: 'center' })
+    }
+    revealTab()
+    bar.addEventListener('change', revealTab)
+    return () => bar.removeEventListener('change', revealTab)
+  }, [active])
+
   return (
     <nav className="sidebar" aria-label="Main navigation">
       {NAV.map(({ heading, items }) => (
@@ -43,6 +58,7 @@ export default function Sidebar({ active, onNav }: Props) {
           {items.map(({ id, icon, label, title }) => (
             <button
               key={id}
+              ref={active === id ? currentTab : null}
               className={`sidebar-btn ${active === id ? 'active' : ''}`}
               title={title}
               onClick={() => onNav(id)}

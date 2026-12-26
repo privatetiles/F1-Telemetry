@@ -34,7 +34,7 @@ export default function LandingPage() {
       <header className="home-nav">
         <a className="home-brand" href="#home" aria-label="F1vis home"><b>F1</b><span>vis.app</span></a>
         <nav className="home-nav-links" aria-label="Main navigation">
-          <a href="#explore">Explore</a><a href="#calendar">Race calendar</a><a href="/about/">About</a>
+          <a href="#explore">Explore</a><a href="#calendar">Race calendar</a><a href="#blogs">Blogs</a><a href="/about/">About</a>
         </nav>
         <a className="home-nav-cta" href="#telemetry">Open telemetry <Icon name="arrow-right" size={14} /></a>
       </header>

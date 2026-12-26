@@ -940,7 +940,7 @@
     gap: 12px;
   }
 
-  .home-nav-links {
+  .home-nav-links a:not([href="#blogs"]) {
     display: none;
   }
 
