@@ -13,13 +13,13 @@ Belgium GP / Spa-Francorchamps,median_absolute_delta,1:42.357,102.357,2025 targe
 Belgium GP / Spa-Francorchamps,mean_absolute_delta,1:42.725,102.725,2025 target pole + mean same-circuit pole delta,2.151,2.163,1:40.562,100.562,NOR,McLaren
 Belgium GP / Spa-Francorchamps,trimmed_mean_absolute_delta,1:42.622,102.622,2025 target pole + trimmed-mean same-circuit pole delta,2.048,2.060,1:40.562,100.562,NOR,McLaren
 Belgium GP / Spa-Francorchamps,linear_regression,1:41.643,101.643,least-squares 2026 pole seconds = alpha + beta * 2025 pole seconds,1.075,1.081,1:40.562,100.562,NOR,McLaren
-Hungary GP / Hungaroring,primary_median_pct,1:16.663,76.663,2025 target pole * median 2026/2025 same-circuit pole ratio,2.368,1.773,1:14.890,74.890,NOR,McLaren
-Hungary GP / Hungaroring,mean_pct,1:17.007,77.007,2025 target pole * mean 2026/2025 same-circuit pole ratio,2.826,2.117,1:14.890,74.890,NOR,McLaren
-Hungary GP / Hungaroring,trimmed_mean_pct,1:16.936,76.936,2025 target pole * trimmed-mean 2026/2025 same-circuit pole ratio,2.732,2.046,1:14.890,74.890,NOR,McLaren
-Hungary GP / Hungaroring,median_absolute_delta,1:16.685,76.685,2025 target pole + median same-circuit pole delta,2.397,1.795,1:14.890,74.890,NOR,McLaren
-Hungary GP / Hungaroring,mean_absolute_delta,1:17.053,77.053,2025 target pole + mean same-circuit pole delta,2.889,2.163,1:14.890,74.890,NOR,McLaren
-Hungary GP / Hungaroring,trimmed_mean_absolute_delta,1:16.950,76.950,2025 target pole + trimmed-mean same-circuit pole delta,2.750,2.060,1:14.890,74.890,NOR,McLaren
-Hungary GP / Hungaroring,linear_regression,1:17.245,77.245,least-squares 2026 pole seconds = alpha + beta * 2025 pole seconds,3.145,2.355,1:14.890,74.890,NOR,McLaren
+Hungary GP / Hungaroring,primary_median_pct,1:17.157,77.157,2025 target pole * median 2026/2025 same-circuit pole ratio,2.368,1.785,1:15.372,75.372,LEC,Ferrari
+Hungary GP / Hungaroring,mean_pct,1:17.502,77.502,2025 target pole * mean 2026/2025 same-circuit pole ratio,2.826,2.130,1:15.372,75.372,LEC,Ferrari
+Hungary GP / Hungaroring,trimmed_mean_pct,1:17.431,77.431,2025 target pole * trimmed-mean 2026/2025 same-circuit pole ratio,2.732,2.059,1:15.372,75.372,LEC,Ferrari
+Hungary GP / Hungaroring,median_absolute_delta,1:17.167,77.167,2025 target pole + median same-circuit pole delta,2.382,1.795,1:15.372,75.372,LEC,Ferrari
+Hungary GP / Hungaroring,mean_absolute_delta,1:17.535,77.535,2025 target pole + mean same-circuit pole delta,2.870,2.163,1:15.372,75.372,LEC,Ferrari
+Hungary GP / Hungaroring,trimmed_mean_absolute_delta,1:17.432,77.432,2025 target pole + trimmed-mean same-circuit pole delta,2.733,2.060,1:15.372,75.372,LEC,Ferrari
+Hungary GP / Hungaroring,linear_regression,1:17.703,77.703,least-squares 2026 pole seconds = alpha + beta * 2025 pole seconds,3.093,2.331,1:15.372,75.372,LEC,Ferrari
 British GP / Silverstone,primary_median_pct,1:26.902,86.902,2025 target pole * median 2026/2025 same-circuit pole ratio,2.368,2.010,1:24.892,84.892,VER,Red Bull Racing
 British GP / Silverstone,mean_pct,1:27.291,87.291,2025 target pole * mean 2026/2025 same-circuit pole ratio,2.826,2.399,1:24.892,84.892,VER,Red Bull Racing
 British GP / Silverstone,trimmed_mean_pct,1:27.211,87.211,2025 target pole * trimmed-mean 2026/2025 same-circuit pole ratio,2.732,2.319,1:24.892,84.892,VER,Red Bull Racing
