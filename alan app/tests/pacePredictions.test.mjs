@@ -67,6 +67,16 @@ test('saved forecasts retain complete grids, team snapshots and pole summaries w
     assert.ok(!dutch.some(d => d.driver === 'HAD'))
     assert.equal(drivers.find(d => d.race === 'Singapore GP' && d.driver === 'HAD').team, 'Red Bull Racing')
 
+    const hungary = poles.find(p => p.race === 'Hungary GP / Hungaroring')
+    assert.equal(hungary.anchorDriver, 'LEC')
+    assert.equal(hungary.anchorPole, '1:15.372')
+    assert.equal(hungary.predictedTime, '1:17.157')
+    for (const driver of drivers.filter(d => d.race === hungary.race)) {
+      assert.equal(driver.poleTime, hungary.predictedTime)
+      assert.equal(driver.poleSeconds, 77.157)
+      assert.equal(Math.round((driver.predictedSeconds - driver.gap) * 1000), 77157)
+    }
+
     const legacyFiles = [
       'four_race_2026_delta_predictions_from_new_maps.csv',
       'zandvoort_2026_team_delta_predictions_recency_weighted.csv',
