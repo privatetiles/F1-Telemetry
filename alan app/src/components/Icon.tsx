@@ -5,7 +5,7 @@ export type IconName =
   | 'circuits' | 'pace' | 'predict' | 'insights' | 'games' | 'classics'
   | 'socials' | 'updates' | 'help' | 'settings' | 'radio' | 'camera'
   | 'battery' | 'lock' | 'coffee' | 'plus' | 'minus' | 'reset' | 'share'
-  | 'contract'
+  | 'contract' | 'book'
   | 'arrow-left' | 'arrow-right' | 'chevron-down'
 
 interface Props extends SVGProps<SVGSVGElement> {
@@ -23,6 +23,7 @@ const paths: Record<IconName, React.ReactNode> = {
   circuits: <><path d="M4 7.5 9 4l6 3 5-3v13l-5 3-6-3-5 3Z"/><path d="M9 4v13M15 7v13"/></>,
   pace: <><path d="M4 19V9M10 19V5M16 19v-7M22 19H2"/></>,
   predict: <><path d="M4 18 9 13l4 3 7-9"/><path d="M15 7h5v5"/></>,
+  book: <><path d="M12 6C9 4 6 4 2 5v14c4-1 7-1 10 1 3-2 6-2 10-1V5c-4-1-7-1-10 1Z"/><path d="M12 6v14"/></>,
   insights: <><path d="M5 4h14v16H5z"/><path d="M8 8h8M8 12h8M8 16h5"/></>,
   games: <><path d="M8 8h8a5 5 0 0 1 4.7 6.7l-1 2.7a2 2 0 0 1-3.3.8L14 16h-4l-2.4 2.2a2 2 0 0 1-3.3-.8l-1-2.7A5 5 0 0 1 8 8Z"/><path d="M8 11v4M6 13h4M16.5 12.5h.01M18.5 14.5h.01"/></>,
   classics: <><path d="M13 2 5 14h7l-1 8 8-12h-7z"/></>,

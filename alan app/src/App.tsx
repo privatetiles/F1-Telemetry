@@ -30,6 +30,7 @@ import MiniSectorTimeline from './components/MiniSectorTimeline'
 import StaticTrackMap from './components/StaticTrackMap'
 import PaceAnalysisView from './components/PaceAnalysisView'
 import PaceAnalysis2View from './components/PaceAnalysis2View'
+import BlogsPage from './components/BlogsPage'
 import ChampionshipForecastView from './components/ChampionshipForecastView'
 import Sidebar from './components/Sidebar'
 import type { AppView } from './components/Sidebar'
@@ -148,7 +149,7 @@ export default function App() {
   const [tunedDriver, setTunedDriver] = useState<string | null>(null)
   const [activeRadioCaption, setActiveRadioCaption] = useState<{ driver: string; url: string; text?: string } | null>(null)
   const [raceControlMessages, setRaceControlMessages] = useState<RaceControlMessage[]>([])
-  const [tutorialOpen, setTutorialOpen] = useState(() => !localStorage.getItem('f1vis_tour_done'))
+  const [tutorialOpen, setTutorialOpen] = useState(() => activeView !== 'blogs' && !localStorage.getItem('f1vis_tour_done'))
   const [authUser, setAuthUser]         = useState<User | null>(null)
   const [profile, setProfile]           = useState<Profile | null>(null)
   const [authModalOpen, setAuthModalOpen] = useState(false)
@@ -1067,6 +1068,8 @@ export default function App() {
             <TeamsPage />
           ) : activeView === 'circuits' ? (
             <CircuitsPage />
+          ) : activeView === 'blogs' ? (
+            <BlogsPage />
           ) : activeView === 'insights' ? (
             <InsightsPage />
           ) : activeView === 'games' ? (

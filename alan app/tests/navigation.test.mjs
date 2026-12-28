@@ -13,7 +13,7 @@ test('the welcome screen is separate from the homepage', () => {
 })
 
 test('all existing workspace deep links still resolve', () => {
-  const views = ['telemetry', 'standings', 'calendar', 'results', 'drivers', 'teams', 'circuits', 'pace', 'pace2', 'insights', 'games', 'historicalraces', 'socials', 'changelog']
+  const views = ['telemetry', 'standings', 'calendar', 'results', 'drivers', 'teams', 'circuits', 'pace', 'pace2', 'blogs', 'insights', 'games', 'historicalraces', 'socials', 'changelog']
   for (const view of views) {
     assert.equal(pageFromHash(`#${view}`), view)
     assert.equal(pageFromHash(`#/${view}`), view)

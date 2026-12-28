@@ -12,6 +12,11 @@
   text-decoration: none;
 }
 
+.welcome-links {
+  display: flex;
+  gap: 20px;
+}
+
 .welcome-about {
   color: #9aa5b1;
   font-size: 12px;

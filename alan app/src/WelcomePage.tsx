@@ -10,7 +10,10 @@ export default function WelcomePage() {
           <span className="land-logo-f1">F1</span>
           <span className="land-logo-text">Telemetry</span>
         </a>
-        <a className="welcome-about" href="/about/">About Us</a>
+        <nav className="welcome-links" aria-label="Main navigation">
+          <a className="welcome-about" href="#blogs">Blogs</a>
+          <a className="welcome-about" href="/about/">About Us</a>
+        </nav>
       </header>
       <main className="land-hero">
         <div className="land-hero-body">
