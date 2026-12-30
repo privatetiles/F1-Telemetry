@@ -47,6 +47,7 @@ import SocialsPage from './components/SocialsPage'
 import BattleTracker from './components/BattleTracker'
 import HistoricalRacesPage from './components/HistoricalRacesPage'
 import ContractsPage from './components/ContractsPage'
+import SeasonReview2026Page from './components/SeasonReview2026Page'
 import PositionChart from './components/PositionChart'
 import Settings, { getStoredTheme, applyTheme } from './components/Settings'
 import Icon from './components/Icon'
@@ -1088,6 +1089,8 @@ export default function App() {
             <ChangelogPage />
           ) : activeView === 'contracts' ? (
             <ContractsPage />
+          ) : activeView === 'seasonreview' ? (
+            <SeasonReview2026Page />
           ) : activeView === 'pace' ? (
             <PaceAnalysisView />
           ) : activeView === 'pace2' ? (

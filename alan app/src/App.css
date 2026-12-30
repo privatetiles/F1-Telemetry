@@ -4742,6 +4742,177 @@
 .lb-date  { font-size: 11px; color: #445; }
 .lb-empty { text-align: center; color: #445; font-size: 13px; padding: 32px 0; }
 
+/* ── Season Review 2026 ── */
+.sr-page { max-width: 860px; }
+
+.sr-hero {
+  position: relative;
+  margin-bottom: 48px;
+  padding: 48px 0 40px;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+.sr-hero-eyebrow {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #556;
+  margin-bottom: 10px;
+}
+.sr-hero-title {
+  font-size: 44px;
+  font-weight: 800;
+  line-height: 1.1;
+  color: #fff;
+  margin: 0 0 16px;
+}
+.sr-hero-name { }
+.sr-hero-sub {
+  font-size: 15px;
+  color: #778;
+  line-height: 1.6;
+}
+.sr-hero-trophy {
+  position: absolute;
+  top: 40px;
+  right: 0;
+  font-size: 72px;
+  line-height: 1;
+  opacity: 0.85;
+}
+@media (max-width: 600px) {
+  .sr-hero-title { font-size: 30px; }
+  .sr-hero-trophy { font-size: 44px; top: 48px; }
+}
+
+.sr-section { margin-bottom: 52px; }
+.sr-section-title {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #556;
+  margin: 0 0 20px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+}
+
+/* championship grid */
+.sr-champ-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.sr-champ-card {
+  flex: 1 1 160px;
+  background: #13151a;
+  border: 1px solid #1e2029;
+  border-radius: 12px;
+  padding: 18px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.sr-champ-p1 {
+  border-color: rgba(212,175,55,0.35);
+  background: rgba(212,175,55,0.05);
+}
+.sr-champ-pos { font-size: 11px; font-weight: 700; letter-spacing: 0.08em; margin-bottom: 4px; }
+.sr-champ-flag { font-size: 20px; line-height: 1; margin-bottom: 2px; }
+.sr-champ-driver { font-size: 20px; font-weight: 800; line-height: 1; }
+.sr-champ-fullname { font-size: 12px; color: #556; margin-bottom: 4px; }
+.sr-champ-note { font-size: 11px; color: #d4af37; margin-bottom: 4px; }
+.sr-champ-stats { display: flex; gap: 10px; font-size: 12px; color: #556; flex-wrap: wrap; margin-top: 6px; }
+.sr-champ-stats strong { color: #aab; }
+
+/* round-by-round */
+.sr-rounds {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.sr-round-row {
+  display: grid;
+  grid-template-columns: 28px 26px 1fr auto auto;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 12px;
+  border-radius: 8px;
+  background: #0d0f14;
+  border: 1px solid transparent;
+  transition: border-color 0.1s;
+}
+.sr-round-row:hover { border-color: #1e2029; }
+.sr-round-num { font-size: 11px; color: #334; font-weight: 600; font-variant-numeric: tabular-nums; }
+.sr-round-flag { font-size: 16px; line-height: 1; }
+.sr-round-name {
+  font-size: 13px;
+  color: #ccd;
+  font-weight: 500;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.sr-round-note { font-size: 11px; color: #d4af37; }
+.sr-round-pole, .sr-round-winner {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  white-space: nowrap;
+}
+.sr-round-label { font-size: 10px; font-weight: 700; letter-spacing: 0.08em; color: #334; }
+.sr-round-time { font-size: 11px; color: #445; font-variant-numeric: tabular-nums; }
+@media (max-width: 600px) {
+  .sr-round-row { grid-template-columns: 24px 22px 1fr auto; }
+  .sr-round-pole { display: none; }
+  .sr-round-time { display: none; }
+}
+
+/* storylines */
+.sr-stories {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 16px;
+}
+.sr-story-card {
+  background: #13151a;
+  border: 1px solid #1e2029;
+  border-radius: 12px;
+  padding: 20px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.sr-story-tag {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #556;
+}
+.sr-story-title { font-size: 15px; font-weight: 700; color: #dde; }
+.sr-story-body { font-size: 13px; color: #778; line-height: 1.6; }
+
+/* 2027 teaser */
+.sr-next-season {
+  background: linear-gradient(135deg, #0d0f14 0%, #111320 100%);
+  border: 1px solid #1e2238;
+  border-radius: 16px;
+  padding: 36px 40px;
+  text-align: center;
+}
+.sr-next-eyebrow {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #446;
+  margin-bottom: 8px;
+}
+.sr-next-title { font-size: 32px; font-weight: 800; color: #fff; margin-bottom: 10px; }
+.sr-next-body { font-size: 14px; color: #778; line-height: 1.6; max-width: 480px; margin: 0 auto; }
+
 /* ── Socials ── */
 .socials-grid {
   display: flex;

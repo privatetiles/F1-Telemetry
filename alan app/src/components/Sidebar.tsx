@@ -1,7 +1,7 @@
 import { useEffect, useRef } from 'react'
 import Icon, { type IconName } from './Icon'
 
-type AppView = 'telemetry' | 'standings' | 'calendar' | 'results' | 'drivers' | 'teams' | 'circuits' | 'pace' | 'pace2' | 'championship' | 'insights' | 'blogs' | 'games' | 'historicalraces' | 'socials' | 'changelog' | 'contracts'
+type AppView = 'telemetry' | 'standings' | 'calendar' | 'results' | 'drivers' | 'teams' | 'circuits' | 'pace' | 'pace2' | 'championship' | 'insights' | 'blogs' | 'games' | 'historicalraces' | 'socials' | 'changelog' | 'contracts' | 'seasonreview'
 
 interface Props {
   active: AppView
@@ -31,6 +31,7 @@ const NAV: Array<{ heading: string; items: Array<{ id: AppView; icon: IconName; 
     { id: 'historicalraces', icon: 'classics', label: 'Classic races', title: 'Historic race replays' },
   ] },
   { heading: 'More', items: [
+    { id: 'seasonreview', icon: 'standings', label: '2026 Season', title: '2026 season review' },
     { id: 'socials', icon: 'socials', label: 'Community', title: 'Community' },
     { id: 'changelog', icon: 'updates', label: 'Updates', title: 'Product updates' },
   ] },
