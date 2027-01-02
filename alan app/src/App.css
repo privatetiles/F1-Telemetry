@@ -946,7 +946,6 @@
   flex-direction: column;
   flex-shrink: 0;
   width: 200px;
-  overflow: hidden;
 }
 
 .pro-download-csv-btn {
@@ -1021,7 +1020,6 @@
   border-left: 1px solid var(--bg-raised);
   display: flex;
   flex-direction: column;
-  overflow: hidden;
 }
 
 .battle-header {
@@ -5425,8 +5423,8 @@
   border: 1px solid #202832;
   border-radius: 10px;
   background: #0d1218;
-  overflow: hidden;
 }
+.static-track-center { overflow: hidden; }
 .driver-panel { width: 210px; border-right: 1px solid #202832; }
 .panel-header { min-height: 44px; padding: 0 13px; border-bottom-color: #202832; }
 .panel-title { color: #8b95a1; font-size: 10px; letter-spacing: 0.1em; }
@@ -5974,8 +5972,7 @@
     flex: 0 0 auto;
     justify-content: flex-end;
     gap: 7px;
-    overflow-x: auto;
-    overflow-y: hidden;
+    flex-wrap: wrap;
     scrollbar-width: thin;
   }
   .progress-slider-wrap { min-width: 180px; }
