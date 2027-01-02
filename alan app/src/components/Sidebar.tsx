@@ -54,7 +54,7 @@ export default function Sidebar({ active, onNav }: Props) {
   return (
     <nav className="sidebar" aria-label="Main navigation">
       {NAV.map(({ heading, items }) => (
-        <div className="sidebar-group" key={heading}>
+        <div className="sidebar-group" key={heading} data-group={heading}>
           <span className="sidebar-heading">{heading}</span>
           {items.map(({ id, icon, label, title }) => (
             <button

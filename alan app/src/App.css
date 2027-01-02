@@ -5270,6 +5270,32 @@
   text-transform: none;
 }
 
+/* ── Sidebar group accent colors ── */
+/* Race — red */
+.sidebar-group[data-group="Race"] .sidebar-heading { color: #e84545; }
+.sidebar-group[data-group="Race"] .sidebar-btn:hover .sidebar-icon { color: #e84545; }
+.sidebar-group[data-group="Race"] .sidebar-btn.active { background: rgba(232,69,69,0.09); }
+.sidebar-group[data-group="Race"] .sidebar-btn.active::before { background: #e84545; }
+.sidebar-group[data-group="Race"] .sidebar-btn.active .sidebar-icon { color: #e84545; }
+/* Explore — blue */
+.sidebar-group[data-group="Explore"] .sidebar-heading { color: #3b82f6; }
+.sidebar-group[data-group="Explore"] .sidebar-btn:hover .sidebar-icon { color: #3b82f6; }
+.sidebar-group[data-group="Explore"] .sidebar-btn.active { background: rgba(59,130,246,0.09); }
+.sidebar-group[data-group="Explore"] .sidebar-btn.active::before { background: #3b82f6; }
+.sidebar-group[data-group="Explore"] .sidebar-btn.active .sidebar-icon { color: #3b82f6; }
+/* Analysis — purple */
+.sidebar-group[data-group="Analysis"] .sidebar-heading { color: #a855f7; }
+.sidebar-group[data-group="Analysis"] .sidebar-btn:hover .sidebar-icon { color: #a855f7; }
+.sidebar-group[data-group="Analysis"] .sidebar-btn.active { background: rgba(168,85,247,0.09); }
+.sidebar-group[data-group="Analysis"] .sidebar-btn.active::before { background: #a855f7; }
+.sidebar-group[data-group="Analysis"] .sidebar-btn.active .sidebar-icon { color: #a855f7; }
+/* More — green */
+.sidebar-group[data-group="More"] .sidebar-heading { color: #22c55e; }
+.sidebar-group[data-group="More"] .sidebar-btn:hover .sidebar-icon { color: #22c55e; }
+.sidebar-group[data-group="More"] .sidebar-btn.active { background: rgba(34,197,94,0.09); }
+.sidebar-group[data-group="More"] .sidebar-btn.active::before { background: #22c55e; }
+.sidebar-group[data-group="More"] .sidebar-btn.active .sidebar-icon { color: #22c55e; }
+
 .app-header-resizer,
 .app-sidebar-resizer {
   position: absolute;
@@ -5507,6 +5533,10 @@
   .sidebar-btn { width: auto; flex: 0 0 auto; flex-direction: column; justify-content: center; gap: 4px; min-width: 66px; min-height: 62px; padding: 6px 9px; border: 0; border-radius: 0; box-shadow: none; }
   .sidebar-btn.active { background: transparent; box-shadow: inset 0 2px 0 var(--accent); }
   .sidebar-btn.active::before { display: none; }
+  .sidebar-group[data-group="Race"] .sidebar-btn.active { box-shadow: inset 0 2px 0 #e84545; }
+  .sidebar-group[data-group="Explore"] .sidebar-btn.active { box-shadow: inset 0 2px 0 #3b82f6; }
+  .sidebar-group[data-group="Analysis"] .sidebar-btn.active { box-shadow: inset 0 2px 0 #a855f7; }
+  .sidebar-group[data-group="More"] .sidebar-btn.active { box-shadow: inset 0 2px 0 #22c55e; }
   .sidebar-icon { width: auto; }
   .sidebar-label { font-size: 9px; white-space: nowrap; }
   .compact-sidebar .sidebar-label { display: inline; }
